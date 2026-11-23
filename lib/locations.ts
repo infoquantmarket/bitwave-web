@@ -43,10 +43,10 @@ export const locations: Location[] = [
     mapsUrl: "https://maps.google.com/?q=Centro+Comercial+Oviedo+Medellin",
     embedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521298893093!2d-75.56880492426644!3d6.208706927357158!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4429e22c51d58d%3A0x1a31b1d52f37b1d5!2sCentro%20Comercial%20Oviedo!5e0!3m2!1ses!2sco!4v1",
     hours: {
-      es: "Lun–Vie 8am–7pm · Sáb 9am–4pm · Dom y festivos cerrado",
-      en: "Mon–Fri 8am–7pm · Sat 9am–4pm · Sun & holidays closed",
+      es: "Lun–Vie 8am–6pm · Sáb 9am–4pm · Dom y festivos cerrado",
+      en: "Mon–Fri 8am–6pm · Sat 9am–4pm · Sun & holidays closed",
     },
-    openingHours: ["Mo-Fr 08:00-19:00", "Sa 09:00-16:00"],
+    openingHours: ["Mo-Fr 08:00-18:00", "Sa 09:00-16:00"],
     image: "/images/sede-oviedo.jpg",
   },
   {

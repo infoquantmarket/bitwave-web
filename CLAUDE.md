@@ -80,7 +80,7 @@ KYC en producción vía Zabio: https://www.zabio.xyz/i/bitwave (lib/config.ts �
 ## Configuración central
 - lib/config.ts → WhatsApp, email, nombre legal, NIT, zabioUrl
 - lib/locations.ts → 3 sedes con dirección, horario y embed de Google Maps
-  - Horarios: Oviedo y Viva → Lun–Vie 8am–7pm, Sáb 9am–4pm; Coltejer → Lun–Vie 8am–5pm,
+  - Horarios: Oviedo → Lun–Vie 8am–6pm, Sáb 9am–4pm; Viva → Lun–Vie 8am–7pm, Sáb 9am–4pm; Coltejer → Lun–Vie 8am–5pm,
     Sáb 9am–1pm. Domingos y festivos cerrado (todas).
 
 ## Restricciones de copy
