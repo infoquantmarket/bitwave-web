@@ -29,13 +29,13 @@ export default async function ContactSection() {
             </div>
             <div className="text-center">
               <p className="text-white font-semibold text-base mb-1">{t("qrLabel")}</p>
-              <p className="text-white/60 text-sm">{t("qrSub")}</p>
+              <p className="text-white/85 text-sm">{t("qrSub")}</p>
             </div>
             <a
               href={siteConfig.zabioUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-brand-accent hover:bg-green-600 text-white font-bold px-6 py-3 rounded-lg transition-colors text-base w-full justify-center"
+              className="inline-flex items-center gap-2 bg-brand-accent hover:bg-[#1b5e34] text-white font-bold px-6 py-3 rounded-lg transition-colors text-base w-full justify-center"
             >
               {t("startBtn")}
               <ArrowRight size={18} />
@@ -49,7 +49,7 @@ export default async function ContactSection() {
             </div>
             <div className="text-center">
               <p className="text-white font-semibold text-lg mb-2">{t("whatsappTitle")}</p>
-              <p className="text-white/60 text-sm leading-relaxed">{t("whatsappDesc")}</p>
+              <p className="text-white/85 text-sm leading-relaxed">{t("whatsappDesc")}</p>
             </div>
             <a
               href={getWhatsAppUrl(undefined, locale)}

@@ -25,7 +25,7 @@ export default async function Footer({ locale }: { locale: string }) {
             className="w-28 h-28 object-contain"
           />
           <p className="text-xs text-white/70 leading-relaxed mt-2">{t("tagline")}</p>
-          <div className="mt-2 text-xs text-white/50">
+          <div className="mt-2 text-xs text-white/70">
             <p>{siteConfig.companyName}</p>
             <p>NIT: {siteConfig.nit}</p>
           </div>
@@ -33,7 +33,7 @@ export default async function Footer({ locale }: { locale: string }) {
 
         <div>
           <h3 className="text-xs font-semibold uppercase tracking-wider text-white/60 mb-3">{t("links")}</h3>
-          <ul className="space-y-1.5 text-xs text-white/80">
+          <ul className="text-xs text-white/80">
             {[
               { label: nav("howItWorks"), href: `${prefix}/#como-funciona` },
               { label: nav("rate"), href: ratePath(locale) },
@@ -44,7 +44,7 @@ export default async function Footer({ locale }: { locale: string }) {
               { label: nav("contact"), href: `${prefix}/#contacto` },
             ].map((l) => (
               <li key={l.href}>
-                <Link href={l.href} className="hover:text-white transition-colors">{l.label}</Link>
+                <Link href={l.href} className="inline-flex min-h-8 min-w-8 items-center hover:text-white transition-colors">{l.label}</Link>
               </li>
             ))}
           </ul>
@@ -57,8 +57,7 @@ export default async function Footer({ locale }: { locale: string }) {
               <li key={loc.id} className="flex gap-1.5">
                 <MapPin size={12} className="mt-0.5 flex-shrink-0 text-brand-accent" />
                 <span>
-                  <Link href={locationPath(loc.id, locale)} className="font-medium text-white hover:underline">{loc.name}</Link>
-                  <br />
+                  <Link href={locationPath(loc.id, locale)} className="flex w-fit min-h-8 items-center font-medium text-white hover:underline">{loc.name}</Link>
                   {loc.address}, {loc.city}
                 </span>
               </li>
@@ -67,11 +66,11 @@ export default async function Footer({ locale }: { locale: string }) {
         </div>
 
         <div>
-          <p className="text-xs text-white/40 leading-relaxed">{t("disclaimer")}</p>
+          <p className="text-xs text-white/70 leading-relaxed">{t("disclaimer")}</p>
         </div>
       </div>
 
-      <div className="border-t border-white/10 py-3 text-center text-xs text-white/40">
+      <div className="border-t border-white/10 py-3 text-center text-xs text-white/70">
         © {year} {siteConfig.companyName} · {t("rights")}
       </div>
     </footer>

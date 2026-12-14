@@ -78,7 +78,7 @@ export default function NetworkExplorer() {
             <div key={label} className="flex gap-2.5">
               <Icon size={15} className="mt-0.5 flex-shrink-0 text-brand-accent" aria-hidden="true" />
               <div>
-                <dt className="text-[11px] font-semibold uppercase tracking-wider text-text-body/70">{label}</dt>
+                <dt className="text-[11px] font-semibold uppercase tracking-wider text-text-body">{label}</dt>
                 <dd className="text-text-title">{value}</dd>
               </div>
             </div>

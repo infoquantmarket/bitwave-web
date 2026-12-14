@@ -45,7 +45,7 @@ export default function LocationsSection() {
               </div>
               <Link
                 href={locationPath(loc.id, locale)}
-                className="block mb-3 text-sm font-semibold text-brand-primary hover:text-brand-accent transition-colors"
+                className="flex w-fit min-h-11 items-center text-sm font-semibold text-brand-primary hover:text-brand-accent transition-colors"
                 onClick={(e) => e.stopPropagation()}
               >
                 {t("viewPage")} →
@@ -54,7 +54,7 @@ export default function LocationsSection() {
                 href={loc.mapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-accent hover:text-brand-primary transition-colors"
+                className="flex w-fit min-h-11 items-center gap-1.5 text-sm font-semibold text-brand-accent hover:text-brand-primary transition-colors"
                 onClick={(e) => e.stopPropagation()}
               >
                 {t("directions")}

@@ -25,8 +25,10 @@ BitWave S.A.S. es una empresa colombiana con sede en Medellín que opera dos lí
 
 ## Tasa de compra y redes
 
-- Página de tasa aproximada, negociación, redes (Polygon, Ethereum, Tron, Solana) y guía para enviar criptoactivos: https://www.bitwaveco.com/tasa-de-compra · https://www.bitwaveco.com/en/usdt-cop-rate
-- Verificador gratuito de billeteras (sanciones OFAC y alertas de riesgo; informativo, no es un certificado): https://www.bitwaveco.com/verificador-de-billetera · https://www.bitwaveco.com/en/wallet-checker
+- [Tasa de compra y redes](https://www.bitwaveco.com/tasa-de-compra): tasa aproximada, negociación, redes (Polygon, Ethereum, Tron, Solana) y guía para enviar criptoactivos
+- [USDT to COP rate](https://www.bitwaveco.com/en/usdt-cop-rate): the same page in English
+- [Verificador de billeteras](https://www.bitwaveco.com/verificador-de-billetera): gratuito; sanciones OFAC y alertas de riesgo (informativo, no es un certificado)
+- [Wallet checker](https://www.bitwaveco.com/en/wallet-checker): the same tool in English
 
 ## Ubicaciones físicas (Medellín y Envigado, Colombia)
 
@@ -38,9 +40,9 @@ Todos los puntos operan dentro de las oficinas de NUTIFINANZAS:
 
 Páginas por sede (ES / EN):
 
-- Oviedo (El Poblado): https://www.bitwaveco.com/sedes/oviedo · https://www.bitwaveco.com/en/locations/oviedo
-- Coltejer (Centro): https://www.bitwaveco.com/sedes/coltejer · https://www.bitwaveco.com/en/locations/coltejer
-- Viva Envigado: https://www.bitwaveco.com/sedes/viva-envigado · https://www.bitwaveco.com/en/locations/viva-envigado
+- [Sede Oviedo (El Poblado)](https://www.bitwaveco.com/sedes/oviedo) · [English](https://www.bitwaveco.com/en/locations/oviedo)
+- [Sede Coltejer (Centro)](https://www.bitwaveco.com/sedes/coltejer) · [English](https://www.bitwaveco.com/en/locations/coltejer)
+- [Sede Viva Envigado](https://www.bitwaveco.com/sedes/viva-envigado) · [English](https://www.bitwaveco.com/en/locations/viva-envigado)
 
 BitWave y Nutifinanzas son empresas diferentes: BitWave opera estos puntos de atención dentro de las oficinas de Nutifinanzas, bajo contrato de concesión.
 
@@ -54,7 +56,8 @@ BitWave y Nutifinanzas son empresas diferentes: BitWave opera estos puntos de at
 
 - WhatsApp: +573192454560
 - Email: info@bitwaveco.com
-- Sitio web: https://www.bitwaveco.com
+- Sitio web: [bitwaveco.com](https://www.bitwaveco.com)
+- Blog: [artículos](https://www.bitwaveco.com/blog)
 
 ## Aviso legal
 

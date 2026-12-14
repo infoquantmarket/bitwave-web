@@ -58,7 +58,7 @@ KYC en producción vía Zabio: https://www.zabio.xyz/i/bitwave (lib/config.ts �
   del hero vía next/image que sí sniffea el contenido real).
 
 ## Paleta
-- Primario: #1a4a2e  Acento/CTA: #2d8a4e  Fondo alterno: #e8f5ee
+- Primario: #1a4a2e  Acento/CTA: #247a43 (contraste AA; no aclarar)  Fondo alterno: #e8f5ee
 - Títulos: #1a1a1a  Cuerpo: #4b5563
 
 ## Logos e imágenes de marca

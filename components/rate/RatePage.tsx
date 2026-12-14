@@ -369,7 +369,7 @@ export default async function RatePage({ locale }: { locale: Locale }) {
               {t("ctaWa")}
             </a>
           </div>
-          <p className="mt-10 text-xs leading-relaxed text-white/55">{compliance("disclaimer")}</p>
+          <p className="mt-10 text-xs leading-relaxed text-white/75">{compliance("disclaimer")}</p>
         </div>
       </section>
     </main>

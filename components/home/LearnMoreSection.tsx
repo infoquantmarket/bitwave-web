@@ -78,7 +78,7 @@ export default async function LearnMoreSection() {
               </li>
             ))}
           </ul>
-          <p className="mt-4 text-xs leading-relaxed text-white/55">{t("note")}</p>
+          <p className="mt-4 text-xs leading-relaxed text-white/75">{t("note")}</p>
         </div>
       </div>
     </section>
