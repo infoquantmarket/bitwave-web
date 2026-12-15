@@ -3,6 +3,11 @@ export function ratePath(locale: string): string {
   return locale === "en" ? "/en/usdt-cop-rate" : "/tasa-de-compra"
 }
 
+/** Página corta para compartir con el público: /tasa (ES) y /en/rate (EN). */
+export function tasaSharePath(locale: string): string {
+  return locale === "en" ? "/en/rate" : "/tasa"
+}
+
 export type CostLevel = "low" | "mid" | "variable"
 
 export const networks = [
