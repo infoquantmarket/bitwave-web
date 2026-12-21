@@ -1,6 +1,6 @@
 {
  "source": "OFAC SDN List",
- "updated": "2026-12-13",
+ "updated": "2026-12-21",
  "count": 1065,
  "addresses": {
   "0x0330070fd38ec3bb94f58fa55d40368271e9e54a": [
@@ -321,8 +321,8 @@
    "ETH"
   ],
   "0xd882cfc20f52f2599d84b8e8d58c7fb62cfe344b": [
-   "ETH",
-   "ETC"
+   "ETC",
+   "ETH"
   ],
   "0xdb2720ebad55399117ddb4c4a4afd9a4ccada8fe": [
    "ETH"
